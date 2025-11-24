@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main() {
+    char stra[10], strb[10];
+    int i, length1 = 0, length2 = 0;
+
+    printf("Enter the string: ");
+    scanf("%s", stra);
+
+    for(i = 0; stra[i] != '\0'; i++) {
+        length1++;
+    }
+    printf("Length of string a is: %d\n", length1);
+
+    printf("Enter the string: ");
+    scanf("%s", strb);
+
+    for(i = 0; strb[i] != '\0'; i++) {
+        length2++;
+    }
+    printf("Length of string b is: %d\n", length2);
+
+printf("\n Comparison of strings");
+    
+    
+    if(length1>length2){
+        printf("\n string a > string b"); }
+        else if(length2>length1){
+            printf("\n string b >string a");
+        }
+        else{
+            printf("\nEqual strings"); }
+       return 0; 
+}
+
